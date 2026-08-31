@@ -1,0 +1,9 @@
+torch
+torchvision
+open-clip-torch
+umap-learn
+plotly
+pillow
+matplotlib
+tqdm
+numpy
